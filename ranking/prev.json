@@ -1,86 +1,66 @@
 {
- "generatedAt": "2026-11-30T14:51:23+00:00",
- "weekStart": "2026-11-23T03:00:05.284765815Z",
- "weekEnd": "2026-11-30T03:00:03.796160002Z",
+ "generatedAt": "2026-12-07T17:51:50+00:00",
+ "weekStart": "2026-11-30T03:00:03.796160002Z",
+ "weekEnd": "2026-12-07T03:00:10.379281637Z",
  "final": true,
  "eras": {
   "1": {
    "general": [
     {
      "rank": 1,
-     "name": "BeautifulGrowlingGuitar",
-     "score": 2283
+     "name": "SmartBurstingPizza",
+     "score": 2469
     },
     {
      "rank": 2,
-     "name": "StaleWraith110",
-     "score": 428
+     "name": "VirtuousCreed877",
+     "score": 2466
     },
     {
      "rank": 3,
-     "name": "WoefulFaith111",
-     "score": 19
-    },
-    {
-     "rank": 4,
-     "name": "BuoyantPedestal138",
-     "score": 14
+     "name": "SatiricMonth146",
+     "score": 41
     }
    ],
    "evolution": [
     {
      "rank": 1,
-     "name": "BeautifulGrowlingGuitar",
-     "score": 10
+     "name": "VirtuousCreed877",
+     "score": 12
     },
     {
      "rank": 2,
-     "name": "StaleWraith110",
-     "score": 3
+     "name": "SmartBurstingPizza",
+     "score": 11
     }
    ],
    "discovery": [
     {
      "rank": 1,
-     "name": "BeautifulGrowlingGuitar",
+     "name": "SmartBurstingPizza",
      "score": 50
     },
     {
      "rank": 2,
-     "name": "WoefulFaith111",
-     "score": 7
-    },
-    {
-     "rank": 3,
-     "name": "BuoyantPedestal138",
-     "score": 7
-    },
-    {
-     "rank": 4,
-     "name": "StaleWraith110",
-     "score": 4
+     "name": "VirtuousCreed877",
+     "score": 1
     }
    ],
    "merge_master": [
     {
      "rank": 1,
-     "name": "BeautifulGrowlingGuitar",
-     "score": 166
+     "name": "SmartBurstingPizza",
+     "score": 175
     },
     {
      "rank": 2,
-     "name": "StaleWraith110",
-     "score": 18
+     "name": "VirtuousCreed877",
+     "score": 158
     },
     {
      "rank": 3,
-     "name": "WoefulFaith111",
-     "score": 5
-    },
-    {
-     "rank": 4,
-     "name": "BuoyantPedestal138",
-     "score": 3
+     "name": "SatiricMonth146",
+     "score": 10
     }
    ]
   },
@@ -88,280 +68,150 @@
    "general": [
     {
      "rank": 1,
-     "name": "ArtificialHandle94",
-     "score": 37808
+     "name": "SatiricMonth146",
+     "score": 56964
     },
     {
      "rank": 2,
-     "name": "Jhotah00",
-     "score": 11777
+     "name": "SmartBurstingPizza",
+     "score": 17143
     },
     {
      "rank": 3,
-     "name": "BeautifulGrowlingGuitar",
-     "score": 8666
+     "name": "PreoccupiedFactor19",
+     "score": 7155
     },
     {
      "rank": 4,
-     "name": "FierceCreativity106",
-     "score": 3716
-    },
-    {
-     "rank": 5,
-     "name": "KurokoNeko51",
-     "score": 3102
-    },
-    {
-     "rank": 6,
-     "name": "SatiricMonth146",
-     "score": 853
-    },
-    {
-     "rank": 7,
-     "name": "LargerSympathy85",
-     "score": 706
-    },
-    {
-     "rank": 8,
      "name": "Leacam",
-     "score": 302
+     "score": 1272
     }
    ],
    "merge_master": [
     {
      "rank": 1,
-     "name": "ArtificialHandle94",
-     "score": 304
+     "name": "SatiricMonth146",
+     "score": 193
     },
     {
      "rank": 2,
-     "name": "BeautifulGrowlingGuitar",
-     "score": 94
+     "name": "SmartBurstingPizza",
+     "score": 108
     },
     {
      "rank": 3,
-     "name": "KurokoNeko51",
-     "score": 71
+     "name": "PreoccupiedFactor19",
+     "score": 47
     },
     {
      "rank": 4,
-     "name": "SatiricMonth146",
-     "score": 23
-    },
-    {
-     "rank": 5,
-     "name": "FierceCreativity106",
-     "score": 8
-    },
-    {
-     "rank": 6,
-     "name": "Jhotah00",
-     "score": 4
-    },
-    {
-     "rank": 7,
-     "name": "LargerSympathy85",
-     "score": 1
+     "name": "Leacam",
+     "score": 3
     }
    ],
    "producer": [
     {
      "rank": 1,
-     "name": "ArtificialHandle94",
-     "score": 12089
+     "name": "SatiricMonth146",
+     "score": 19985
     },
     {
      "rank": 2,
-     "name": "Jhotah00",
-     "score": 3065
+     "name": "SmartBurstingPizza",
+     "score": 6512
     },
     {
      "rank": 3,
-     "name": "BeautifulGrowlingGuitar",
-     "score": 3023
+     "name": "PreoccupiedFactor19",
+     "score": 1746
     },
     {
      "rank": 4,
-     "name": "FierceCreativity106",
-     "score": 1783
-    },
-    {
-     "rank": 5,
-     "name": "KurokoNeko51",
-     "score": 491
-    },
-    {
-     "rank": 6,
-     "name": "LargerSympathy85",
-     "score": 389
-    },
-    {
-     "rank": 7,
-     "name": "SatiricMonth146",
-     "score": 369
-    },
-    {
-     "rank": 8,
      "name": "Leacam",
-     "score": 123
+     "score": 500
     }
    ],
    "pollinator": [
     {
      "rank": 1,
-     "name": "ArtificialHandle94",
-     "score": 11526
+     "name": "SatiricMonth146",
+     "score": 14453
     },
     {
      "rank": 2,
-     "name": "Jhotah00",
-     "score": 3207
+     "name": "SmartBurstingPizza",
+     "score": 5427
     },
     {
      "rank": 3,
-     "name": "BeautifulGrowlingGuitar",
-     "score": 2868
+     "name": "PreoccupiedFactor19",
+     "score": 2005
     },
     {
      "rank": 4,
-     "name": "FierceCreativity106",
-     "score": 820
-    },
-    {
-     "rank": 5,
-     "name": "KurokoNeko51",
-     "score": 331
-    },
-    {
-     "rank": 6,
-     "name": "LargerSympathy85",
-     "score": 306
-    },
-    {
-     "rank": 7,
-     "name": "SatiricMonth146",
-     "score": 110
-    },
-    {
-     "rank": 8,
      "name": "Leacam",
-     "score": 102
+     "score": 408
     }
    ],
    "predator": [
     {
      "rank": 1,
-     "name": "Jhotah00",
-     "score": 4896
+     "name": "SatiricMonth146",
+     "score": 11382
     },
     {
      "rank": 2,
-     "name": "ArtificialHandle94",
-     "score": 3627
+     "name": "SmartBurstingPizza",
+     "score": 1294
     },
     {
      "rank": 3,
-     "name": "BeautifulGrowlingGuitar",
-     "score": 888
+     "name": "PreoccupiedFactor19",
+     "score": 1215
     },
     {
      "rank": 4,
-     "name": "KurokoNeko51",
-     "score": 831
-    },
-    {
-     "rank": 5,
-     "name": "FierceCreativity106",
-     "score": 587
-    },
-    {
-     "rank": 6,
-     "name": "SatiricMonth146",
-     "score": 92
-    },
-    {
-     "rank": 7,
-     "name": "LargerSympathy85",
-     "score": 20
-    },
-    {
-     "rank": 8,
      "name": "Leacam",
-     "score": 20
+     "score": 96
     }
    ],
    "decomposer": [
     {
      "rank": 1,
-     "name": "ArtificialHandle94",
-     "score": 2925
+     "name": "SatiricMonth146",
+     "score": 2768
     },
     {
      "rank": 2,
-     "name": "BeautifulGrowlingGuitar",
-     "score": 1085
+     "name": "PreoccupiedFactor19",
+     "score": 1214
     },
     {
      "rank": 3,
-     "name": "KurokoNeko51",
-     "score": 774
-    },
-    {
-     "rank": 4,
-     "name": "SatiricMonth146",
-     "score": 148
-    },
-    {
-     "rank": 5,
-     "name": "Jhotah00",
-     "score": 85
-    },
-    {
-     "rank": 6,
-     "name": "FierceCreativity106",
-     "score": 22
+     "name": "SmartBurstingPizza",
+     "score": 246
     }
    ],
    "herbivore": [
     {
      "rank": 1,
-     "name": "ArtificialHandle94",
-     "score": 3014
+     "name": "SatiricMonth146",
+     "score": 8187
     },
     {
      "rank": 2,
-     "name": "BeautifulGrowlingGuitar",
-     "score": 731
+     "name": "SmartBurstingPizza",
+     "score": 3599
     },
     {
      "rank": 3,
-     "name": "Jhotah00",
-     "score": 648
+     "name": "PreoccupiedFactor19",
+     "score": 946
     },
     {
      "rank": 4,
-     "name": "KurokoNeko51",
-     "score": 616
-    },
-    {
-     "rank": 5,
-     "name": "FierceCreativity106",
-     "score": 496
-    },
-    {
-     "rank": 6,
-     "name": "SatiricMonth146",
-     "score": 125
-    },
-    {
-     "rank": 7,
      "name": "Leacam",
-     "score": 92
-    },
-    {
-     "rank": 8,
-     "name": "LargerSympathy85",
-     "score": 10
+     "score": 341
     }
    ]
   },
@@ -370,195 +220,205 @@
     {
      "rank": 1,
      "name": "ArtificialHandle94",
-     "score": 106843
+     "score": 19603
     },
     {
      "rank": 2,
-     "name": "Cálicedefogo01",
-     "score": 22918
+     "name": "marciocarreira",
+     "score": 17027
     },
     {
      "rank": 3,
-     "name": "Leacam",
-     "score": 18573
+     "name": "PreoccupiedFactor19",
+     "score": 6858
     },
     {
      "rank": 4,
-     "name": "Jhotah00",
-     "score": 15150
+     "name": "Leacam",
+     "score": 5235
     },
     {
      "rank": 5,
      "name": "LargerSympathy85",
-     "score": 1131
+     "score": 3530
+    },
+    {
+     "rank": 6,
+     "name": "Cálicedefogo01",
+     "score": 1621
     }
    ],
    "merge_master": [
     {
      "rank": 1,
-     "name": "ArtificialHandle94",
-     "score": 141
+     "name": "PreoccupiedFactor19",
+     "score": 22
     },
     {
      "rank": 2,
-     "name": "Cálicedefogo01",
-     "score": 54
+     "name": "ArtificialHandle94",
+     "score": 12
     },
     {
      "rank": 3,
-     "name": "Jhotah00",
-     "score": 25
+     "name": "marciocarreira",
+     "score": 6
     },
     {
      "rank": 4,
-     "name": "Leacam",
-     "score": 4
+     "name": "Cálicedefogo01",
+     "score": 3
     }
    ],
    "producer": [
     {
      "rank": 1,
      "name": "ArtificialHandle94",
-     "score": 42378
+     "score": 8036
     },
     {
      "rank": 2,
-     "name": "Leacam",
-     "score": 7811
+     "name": "marciocarreira",
+     "score": 4349
     },
     {
      "rank": 3,
-     "name": "Cálicedefogo01",
-     "score": 7478
+     "name": "PreoccupiedFactor19",
+     "score": 3138
     },
     {
      "rank": 4,
-     "name": "Jhotah00",
-     "score": 5882
+     "name": "Leacam",
+     "score": 2546
     },
     {
      "rank": 5,
      "name": "LargerSympathy85",
-     "score": 686
+     "score": 1935
+    },
+    {
+     "rank": 6,
+     "name": "Cálicedefogo01",
+     "score": 494
     }
    ],
    "pollinator": [
     {
      "rank": 1,
      "name": "ArtificialHandle94",
-     "score": 34374
+     "score": 6478
     },
     {
      "rank": 2,
      "name": "Leacam",
-     "score": 7099
+     "score": 2048
     },
     {
      "rank": 3,
-     "name": "Jhotah00",
-     "score": 5279
+     "name": "marciocarreira",
+     "score": 1860
     },
     {
      "rank": 4,
-     "name": "Cálicedefogo01",
-     "score": 3923
+     "name": "PreoccupiedFactor19",
+     "score": 1548
     },
     {
      "rank": 5,
      "name": "LargerSympathy85",
-     "score": 540
+     "score": 1533
+    },
+    {
+     "rank": 6,
+     "name": "Cálicedefogo01",
+     "score": 353
     }
    ],
    "predator": [
     {
      "rank": 1,
      "name": "ArtificialHandle94",
-     "score": 12804
+     "score": 2825
     },
     {
      "rank": 2,
-     "name": "Cálicedefogo01",
-     "score": 5221
+     "name": "marciocarreira",
+     "score": 2497
     },
     {
      "rank": 3,
-     "name": "Jhotah00",
-     "score": 885
+     "name": "Cálicedefogo01",
+     "score": 434
     },
     {
      "rank": 4,
      "name": "Leacam",
-     "score": 843
+     "score": 266
     },
     {
      "rank": 5,
      "name": "LargerSympathy85",
-     "score": 18
+     "score": 124
+    },
+    {
+     "rank": 6,
+     "name": "PreoccupiedFactor19",
+     "score": 81
     }
    ],
    "decomposer": [
     {
      "rank": 1,
      "name": "ArtificialHandle94",
-     "score": 2386
+     "score": 135
     },
     {
      "rank": 2,
-     "name": "Jhotah00",
-     "score": 103
+     "name": "PreoccupiedFactor19",
+     "score": 92
     },
     {
      "rank": 3,
-     "name": "Leacam",
-     "score": 88
-    },
-    {
-     "rank": 4,
      "name": "Cálicedefogo01",
-     "score": 30
+     "score": 10
     }
    ],
    "herbivore": [
     {
      "rank": 1,
-     "name": "ArtificialHandle94",
-     "score": 12222
+     "name": "marciocarreira",
+     "score": 5958
     },
     {
      "rank": 2,
-     "name": "Cálicedefogo01",
-     "score": 6182
+     "name": "ArtificialHandle94",
+     "score": 2043
     },
     {
      "rank": 3,
-     "name": "Leacam",
-     "score": 2832
+     "name": "PreoccupiedFactor19",
+     "score": 2031
     },
     {
      "rank": 4,
-     "name": "Jhotah00",
-     "score": 2291
+     "name": "Leacam",
+     "score": 736
     },
     {
      "rank": 5,
+     "name": "Cálicedefogo01",
+     "score": 396
+    },
+    {
+     "rank": 6,
      "name": "LargerSympathy85",
-     "score": 30
+     "score": 182
     }
    ],
    "expedition": [
     {
      "rank": 1,
-     "name": "Leacam",
-     "score": 1
-    },
-    {
-     "rank": 2,
-     "name": "Jhotah00",
-     "score": 1
-    },
-    {
-     "rank": 3,
-     "name": "ArtificialHandle94",
+     "name": "Cálicedefogo01",
      "score": 1
     }
    ],
@@ -566,12 +426,12 @@
     {
      "rank": 1,
      "name": "ArtificialHandle94",
-     "score": 6
+     "score": 4
     },
     {
      "rank": 2,
-     "name": "Jhotah00",
-     "score": 2
+     "name": "PreoccupiedFactor19",
+     "score": 3
     }
    ]
   },
@@ -580,128 +440,122 @@
     {
      "rank": 1,
      "name": "LargerSympathy85",
-     "score": 185442
+     "score": 192236
     },
     {
      "rank": 2,
-     "name": "AdamantMention40",
-     "score": 16544
+     "name": "Leacam",
+     "score": 52924
     },
     {
      "rank": 3,
-     "name": "Leacam",
-     "score": 6474
+     "name": "IndicativeCash117",
+     "score": 22822
     }
    ],
    "merge_master": [
     {
      "rank": 1,
      "name": "LargerSympathy85",
-     "score": 124
+     "score": 58
     },
     {
      "rank": 2,
-     "name": "AdamantMention40",
-     "score": 21
+     "name": "Leacam",
+     "score": 44
     },
     {
      "rank": 3,
-     "name": "Leacam",
-     "score": 6
+     "name": "IndicativeCash117",
+     "score": 13
     }
    ],
    "producer": [
     {
      "rank": 1,
      "name": "LargerSympathy85",
-     "score": 85035
+     "score": 92267
     },
     {
      "rank": 2,
-     "name": "AdamantMention40",
-     "score": 5728
+     "name": "Leacam",
+     "score": 24682
     },
     {
      "rank": 3,
-     "name": "Leacam",
-     "score": 2970
+     "name": "IndicativeCash117",
+     "score": 7886
     }
    ],
    "pollinator": [
     {
      "rank": 1,
      "name": "LargerSympathy85",
-     "score": 64023
+     "score": 66733
     },
     {
      "rank": 2,
-     "name": "AdamantMention40",
-     "score": 3152
+     "name": "Leacam",
+     "score": 17561
     },
     {
      "rank": 3,
-     "name": "Leacam",
-     "score": 1974
+     "name": "IndicativeCash117",
+     "score": 4830
     }
    ],
    "predator": [
     {
      "rank": 1,
      "name": "LargerSympathy85",
-     "score": 10958
+     "score": 12209
     },
     {
      "rank": 2,
-     "name": "Leacam",
-     "score": 873
+     "name": "IndicativeCash117",
+     "score": 3817
     },
     {
      "rank": 3,
-     "name": "AdamantMention40",
-     "score": 619
+     "name": "Leacam",
+     "score": 3140
     }
    ],
    "decomposer": [
     {
      "rank": 1,
      "name": "LargerSympathy85",
-     "score": 6506
+     "score": 4041
     },
     {
      "rank": 2,
-     "name": "AdamantMention40",
-     "score": 87
+     "name": "IndicativeCash117",
+     "score": 353
     },
     {
      "rank": 3,
      "name": "Leacam",
-     "score": 5
+     "score": 57
     }
    ],
    "herbivore": [
     {
      "rank": 1,
      "name": "LargerSympathy85",
-     "score": 18777
+     "score": 17172
     },
     {
      "rank": 2,
-     "name": "AdamantMention40",
-     "score": 1384
+     "name": "Leacam",
+     "score": 7741
     },
     {
      "rank": 3,
-     "name": "Leacam",
-     "score": 744
+     "name": "IndicativeCash117",
+     "score": 6129
     }
    ],
-   "ascension": [
-    {
-     "rank": 1,
-     "name": "LargerSympathy85",
-     "score": 1
-    }
-   ]
+   "ascension": []
   }
  }
 }
