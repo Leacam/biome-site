@@ -1,6 +1,6 @@
 # Política de Privacidade — Biome Pop
 
-**Última atualização:** 15 de dezembro de 2026
+**Última atualização:** 16 de dezembro de 2026
 **Vigência:** a partir do download do aplicativo
 
 Esta Política de Privacidade descreve como o aplicativo **Biome Pop** ("Aplicativo", "Jogo") trata as informações dos usuários ("você", "Titular"), em conformidade com a **Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018)**, com o **Marco Civil da Internet (Lei nº 12.965/2014)** e, quando aplicável, com o **Regulamento Geral de Proteção de Dados — GDPR (UE 2016/679)**.
@@ -38,7 +38,7 @@ O Biome Pop foi feito para funcionar **sem coletar dados pessoais**. Não há ca
 |---|---|---|
 | Compras dentro do aplicativo | Pacotes de gemas e o Pacote Inicial são pagos pelo **Google Play**. Não recebemos nem armazenamos dados de cartão ou de pagamento; recebemos apenas a confirmação do pedido. | Google Play |
 | Google Play Games | Se você estiver conectado ao Google Play Games: o **salvamento na nuvem** do seu progresso (guardado na sua conta Google) e as **conquistas**. | Google |
-| Ranking | O ranking do jogo usa o **Unity Gaming Services**. Para participar, o jogo cria um identificador anônimo de jogador (sem nome real nem email) e envia à Unity as suas pontuações (recorde do Modo Clássico, estrelas, fase mais longe, maior grupo e telas limpas), o nome que você digitar no Perfil (em branco, aparece "Jogador") e a criatura escolhida como avatar. Esses dados ficam visíveis para os outros jogadores no ranking. Se você estiver conectado ao Google Play Games, o identificador pode ser ligado à sua conta do Play Games, para que a sua posição se mantenha ao reinstalar ou trocar de aparelho. | Unity Technologies |
+| Ranking | O ranking do jogo usa o **Unity Gaming Services**. Para participar, o jogo cria um identificador anônimo de jogador (sem nome real nem email) e envia à Unity as suas pontuações (recorde do Modo Clássico, estrelas, fase mais longe, maior grupo e telas limpas), o seu nome no Google Play Games (sem conexão, um nome aleatório criado pela Unity; não há nome digitado) e a criatura escolhida como avatar. Esses dados ficam visíveis para os outros jogadores no ranking. Para o ranking do **País**, o jogo envia o país do aparelho (o do chip, o da rede ou o do idioma; nunca a localização). Se você estiver conectado ao Google Play Games, o identificador pode ser ligado à sua conta do Play Games, para que a sua posição se mantenha ao reinstalar ou trocar de aparelho, e o jogo envia um código derivado do seu identificador do Play Games (não o identificador), para que os seus amigos encontrem você no ranking dos **Amigos**. A sua lista de amigos do Google Play Games só é lida com a sua permissão, no próprio aparelho, e não é enviada nem guardada. | Unity Technologies |
 | Backup do Android | O próprio Android pode copiar os dados do jogo para o Google Drive da sua conta, conforme as configurações de backup do seu aparelho. | Google |
 | Relatórios de falhas | O Android e o Google Play podem enviar relatórios técnicos de travamentos e erros (modelo do aparelho, versão do sistema), conforme as configurações do seu aparelho. | Google |
 

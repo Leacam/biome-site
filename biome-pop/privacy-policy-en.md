@@ -1,6 +1,6 @@
 # Privacy Policy — Biome Pop
 
-**Last updated:** December 15, 2026
+**Last updated:** December 16, 2026
 **Effective:** from the moment the app is downloaded
 
 This Privacy Policy describes how the **Biome Pop** app ("App", "Game") handles user information ("you"), in accordance with Brazil's **General Data Protection Law — LGPD (Law No. 13,709/2018)**, the **Brazilian Internet Civil Framework (Law No. 12,965/2014)** and, where applicable, the **EU General Data Protection Regulation — GDPR (EU 2016/679)**.
@@ -38,7 +38,7 @@ Biome Pop is designed to work **without collecting personal data**. There is no 
 |---|---|---|
 | In-app purchases | Gem packs and the Starter Pack are paid through **Google Play**. We never receive or store card or payment data; we only receive the order confirmation. | Google Play |
 | Google Play Games | If you are signed in to Google Play Games: **cloud saving** of your progress (stored in your Google account) and **achievements**. | Google |
-| Ranking | The game's ranking uses **Unity Gaming Services**. To take part, the game creates an anonymous player identifier (no real name or email) and sends Unity your scores (Classic Mode high score, stars, farthest level, biggest group and clean boards), the name you type in your Profile (left blank, it shows "Player") and the creature you chose as your avatar. Other players can see this data in the ranking. If you are signed in to Google Play Games, the identifier may be linked to your Play Games account, so your place is kept when you reinstall or change devices. | Unity Technologies |
+| Ranking | The game's ranking uses **Unity Gaming Services**. To take part, the game creates an anonymous player identifier (no real name or email) and sends Unity your scores (Classic Mode high score, stars, farthest level, biggest group and clean boards), your Google Play Games name (when not signed in, a random name created by Unity; no name is typed in) and the creature you chose as your avatar. Other players can see this data in the ranking. For the **Country** ranking, the game sends your device's country (from the SIM card, the network or the language; never your location). If you are signed in to Google Play Games, the identifier may be linked to your Play Games account, so your place is kept when you reinstall or change devices, and the game sends a code derived from your Play Games identifier (not the identifier itself), so your friends can find you in the **Friends** ranking. Your Google Play Games friends list is only read with your permission, on the device itself, and is never sent or stored. | Unity Technologies |
 | Android backup | Android itself may back up the game data to your Google account's Drive, according to your device's backup settings. | Google |
 | Crash reports | Android and Google Play may send technical crash and error reports (device model, OS version), according to your device settings. | Google |
 
